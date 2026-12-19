@@ -195,11 +195,21 @@ opened. Error logs record only the error type and route, never email content.
 
 ## AI tool disclosure
 
-- **Claude (Anthropic)** was used as an AI coding assistant throughout: it wrote most of the code,
-  tests and documentation under my direction, in the hackathon build window.
-- My role: product direction and scope, requirements and security rules, choosing the stack
-  (FastAPI + React), reviewing results, and deciding what shipped.
-- [Add any other AI tools you used, e.g. if you also used ChatGPT for planning prompts.]
+I designed and directed DealPilot and used **Claude (Anthropic)** as my AI coding assistant to write
+most of the code, tests and documentation during the build window. Using a coding agent let one person
+ship a tested, full-stack product in 36 hours.
+
+My work:
+- Chose the problem and track, and planned the 36-hour build.
+- Wrote the security and data rules the project follows (synthetic data only, no secrets in the repo,
+  drafts only, treat every email as untrusted, never invent official requirements).
+- Directed the build through 18 phases: engine, opportunity scoring, fraud detection, replies,
+  dashboard, integration, accuracy work, hardening, judge simulation, Windows deployment and an
+  independent audit.
+- Made the architecture and scope decisions (Streamlit prototype to FastAPI + React; internal export
+  instead of guessing the official Arena format when the starter kit never arrived).
+- Reviewed results, and deployed and tested the app on my own Windows 11 PC, where I found and drove
+  fixes for real setup issues.
 
 ## Reused code disclosure
 
