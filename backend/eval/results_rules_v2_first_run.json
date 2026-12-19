@@ -1,0 +1,94 @@
+{
+  "dataset_size": 16,
+  "mode": "rules_only",
+  "triage_accuracy": 0.875,
+  "per_class": {
+    "legitimate_opportunity": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "support": 5
+    },
+    "uncertain_needs_review": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.888888888888889,
+      "support": 4
+    },
+    "suspicious_possible_scam": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "support": 5
+    },
+    "spam": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "support": 2
+    }
+  },
+  "confusion": {
+    "legitimate_opportunity -> legitimate_opportunity": 5,
+    "spam -> spam": 1,
+    "spam -> uncertain_needs_review": 1,
+    "suspicious_possible_scam -> legitimate_opportunity": 1,
+    "suspicious_possible_scam -> suspicious_possible_scam": 4,
+    "uncertain_needs_review -> uncertain_needs_review": 4
+  },
+  "extraction_accuracy": {
+    "brand_name": 1.0,
+    "budget_amount": 0.9285714285714286,
+    "currency": 1.0,
+    "platforms": 1.0,
+    "has_deadline": 0.9285714285714286
+  },
+  "missing_field_handling": {
+    "gold_null_left_null": "13/14",
+    "gold_present_found": "28/28"
+  },
+  "invalid_json": "0/16",
+  "llm_calls": 0,
+  "llm_failures_or_rejections": 0,
+  "seconds": 0.016,
+  "errors": [
+    {
+      "email_id": "v10",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "budget_amount": {
+          "gold": null,
+          "pred": 4000.0
+        }
+      }
+    },
+    {
+      "email_id": "v13",
+      "gold": "suspicious_possible_scam",
+      "pred": "legitimate_opportunity",
+      "correct": false,
+      "field_errors": {}
+    },
+    {
+      "email_id": "v14",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "has_deadline": {
+          "gold": true,
+          "pred": false
+        }
+      }
+    },
+    {
+      "email_id": "v16",
+      "gold": "spam",
+      "pred": "uncertain_needs_review",
+      "correct": false,
+      "field_errors": {}
+    }
+  ]
+}

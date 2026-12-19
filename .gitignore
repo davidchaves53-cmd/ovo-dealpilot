@@ -1,0 +1,24 @@
+# Secrets (security rule 4)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Local data
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Local scoring settings
+settings.json

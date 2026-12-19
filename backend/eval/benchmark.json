@@ -1,0 +1,77 @@
+{
+  "python": "3.13.18",
+  "platform": "linux",
+  "llm": "not configured (rules only)",
+  "results": {
+    "analyze_single_email (engine only)": {
+      "n": 1000,
+      "avg_ms": 0.838,
+      "median_ms": 0.838,
+      "p95_ms": 1.163,
+      "max_ms": 2.378,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_per_s": 1193.4
+    },
+    "batch_of_58 (engine only)": {
+      "n": 20,
+      "avg_ms": 49.581,
+      "median_ms": 49.416,
+      "p95_ms": 50.321,
+      "max_ms": 51.774,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_per_s": 20.2
+    },
+    "POST /api/analyze (incl. DB write + draft)": {
+      "n": 300,
+      "avg_ms": 5.993,
+      "median_ms": 5.846,
+      "p95_ms": 6.537,
+      "max_ms": 39.873,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_per_s": 166.9
+    },
+    "GET /api/analyses (300 records)": {
+      "n": 50,
+      "avg_ms": 17.263,
+      "median_ms": 16.146,
+      "p95_ms": 33.465,
+      "max_ms": 34.882,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_per_s": 57.9
+    },
+    "GET /api/metrics (300 records)": {
+      "n": 50,
+      "avg_ms": 13.581,
+      "median_ms": 12.319,
+      "p95_ms": 30.815,
+      "max_ms": 31.797,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_per_s": 73.6
+    },
+    "GET /api/arena/export (300 records)": {
+      "n": 20,
+      "avg_ms": 26.136,
+      "median_ms": 24.211,
+      "p95_ms": 42.972,
+      "max_ms": 45.36,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_per_s": 38.3
+    },
+    "POST regenerate draft (template)": {
+      "n": 100,
+      "avg_ms": 4.671,
+      "median_ms": 4.547,
+      "p95_ms": 5.376,
+      "max_ms": 7.504,
+      "errors": 0,
+      "error_rate": 0.0,
+      "throughput_per_s": 214.1
+    }
+  }
+}

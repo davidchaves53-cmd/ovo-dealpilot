@@ -1,0 +1,242 @@
+{
+  "dataset_size": 30,
+  "mode": "rules_only",
+  "triage_accuracy": 0.7666666666666667,
+  "per_class": {
+    "legitimate_opportunity": {
+      "precision": 0.8333333333333334,
+      "recall": 0.5,
+      "f1": 0.625,
+      "support": 10
+    },
+    "uncertain_needs_review": {
+      "precision": 0.45454545454545453,
+      "recall": 0.8333333333333334,
+      "f1": 0.5882352941176471,
+      "support": 6
+    },
+    "suspicious_possible_scam": {
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333,
+      "support": 8
+    },
+    "spam": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    }
+  },
+  "confusion": {
+    "legitimate_opportunity -> legitimate_opportunity": 5,
+    "legitimate_opportunity -> uncertain_needs_review": 5,
+    "spam -> spam": 6,
+    "suspicious_possible_scam -> suspicious_possible_scam": 7,
+    "suspicious_possible_scam -> uncertain_needs_review": 1,
+    "uncertain_needs_review -> legitimate_opportunity": 1,
+    "uncertain_needs_review -> uncertain_needs_review": 5
+  },
+  "extraction_accuracy": {
+    "brand_name": 0.5833333333333334,
+    "budget_amount": 0.875,
+    "currency": 1.0,
+    "platforms": 1.0,
+    "has_deadline": 0.9166666666666666
+  },
+  "missing_field_handling": {
+    "gold_null_left_null": "15/17",
+    "gold_present_found": "44/55"
+  },
+  "invalid_json": "0/30",
+  "llm_calls": 0,
+  "llm_failures_or_rejections": 0,
+  "seconds": 0.027,
+  "errors": [
+    {
+      "email_id": "h02",
+      "gold": "legitimate_opportunity",
+      "pred": "legitimate_opportunity",
+      "correct": true,
+      "field_errors": {
+        "has_deadline": {
+          "gold": true,
+          "pred": false
+        }
+      }
+    },
+    {
+      "email_id": "h03",
+      "gold": "legitimate_opportunity",
+      "pred": "legitimate_opportunity",
+      "correct": true,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Meridian Travel",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h04",
+      "gold": "legitimate_opportunity",
+      "pred": "uncertain_needs_review",
+      "correct": false,
+      "field_errors": {}
+    },
+    {
+      "email_id": "h05",
+      "gold": "legitimate_opportunity",
+      "pred": "uncertain_needs_review",
+      "correct": false,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Northgate Gaming",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h06",
+      "gold": "legitimate_opportunity",
+      "pred": "uncertain_needs_review",
+      "correct": false,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Halo Fitness",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h07",
+      "gold": "legitimate_opportunity",
+      "pred": "uncertain_needs_review",
+      "correct": false,
+      "field_errors": {}
+    },
+    {
+      "email_id": "h10",
+      "gold": "legitimate_opportunity",
+      "pred": "uncertain_needs_review",
+      "correct": false,
+      "field_errors": {}
+    },
+    {
+      "email_id": "h14",
+      "gold": "uncertain_needs_review",
+      "pred": "legitimate_opportunity",
+      "correct": false,
+      "field_errors": {
+        "budget_amount": {
+          "gold": null,
+          "pred": 2000.0
+        }
+      }
+    },
+    {
+      "email_id": "h16",
+      "gold": "uncertain_needs_review",
+      "pred": "uncertain_needs_review",
+      "correct": true,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Quartz Labs",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h17",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Glimmer Cosmetics",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h18",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Orchid Haircare",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h19",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Zentro Wallet",
+          "pred": null
+        },
+        "budget_amount": {
+          "gold": 4000,
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h20",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Funpix",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h21",
+      "gold": "suspicious_possible_scam",
+      "pred": "uncertain_needs_review",
+      "correct": false,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Lakeview Studio",
+          "pred": null
+        },
+        "budget_amount": {
+          "gold": null,
+          "pred": 3000.0
+        }
+      }
+    },
+    {
+      "email_id": "h23",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Solace Skincare",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h24",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "has_deadline": {
+          "gold": true,
+          "pred": false
+        }
+      }
+    }
+  ]
+}

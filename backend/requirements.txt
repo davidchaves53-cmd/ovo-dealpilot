@@ -1,0 +1,10 @@
+# Versions the test suite passed with on Python 3.13 and Python 3.10 (Linux).
+fastapi==0.168.3 ; python_version >= "3.11"
+fastapi==0.162.5 ; python_version < "3.11"   # last FastAPI line tested on Python 3.10
+uvicorn[standard]==0.54.0
+pydantic==2.13.5
+httpx==0.29.0
+pytest==9.1.1
+
+# Optional: only needed to validate against the official Arena schema once the kit arrives
+# jsonschema==4.26.0

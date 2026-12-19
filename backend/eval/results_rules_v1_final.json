@@ -1,0 +1,126 @@
+{
+  "dataset_size": 30,
+  "mode": "rules_only",
+  "triage_accuracy": 1.0,
+  "per_class": {
+    "legitimate_opportunity": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    },
+    "uncertain_needs_review": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    },
+    "suspicious_possible_scam": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 8
+    },
+    "spam": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    }
+  },
+  "confusion": {
+    "legitimate_opportunity -> legitimate_opportunity": 10,
+    "spam -> spam": 6,
+    "suspicious_possible_scam -> suspicious_possible_scam": 8,
+    "uncertain_needs_review -> uncertain_needs_review": 6
+  },
+  "extraction_accuracy": {
+    "brand_name": 0.9166666666666666,
+    "budget_amount": 0.9166666666666666,
+    "currency": 1.0,
+    "platforms": 1.0,
+    "has_deadline": 0.9166666666666666
+  },
+  "missing_field_handling": {
+    "gold_null_left_null": "16/17",
+    "gold_present_found": "52/55"
+  },
+  "invalid_json": "0/30",
+  "llm_calls": 0,
+  "llm_failures_or_rejections": 0,
+  "seconds": 0.027,
+  "errors": [
+    {
+      "email_id": "h02",
+      "gold": "legitimate_opportunity",
+      "pred": "legitimate_opportunity",
+      "correct": true,
+      "field_errors": {
+        "has_deadline": {
+          "gold": true,
+          "pred": false
+        }
+      }
+    },
+    {
+      "email_id": "h06",
+      "gold": "legitimate_opportunity",
+      "pred": "legitimate_opportunity",
+      "correct": true,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Halo Fitness",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h17",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "brand_name": {
+          "gold": "Glimmer Cosmetics",
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h19",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "budget_amount": {
+          "gold": 4000,
+          "pred": null
+        }
+      }
+    },
+    {
+      "email_id": "h21",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "budget_amount": {
+          "gold": null,
+          "pred": 3000.0
+        }
+      }
+    },
+    {
+      "email_id": "h24",
+      "gold": "suspicious_possible_scam",
+      "pred": "suspicious_possible_scam",
+      "correct": true,
+      "field_errors": {
+        "has_deadline": {
+          "gold": true,
+          "pred": false
+        }
+      }
+    }
+  ]
+}
