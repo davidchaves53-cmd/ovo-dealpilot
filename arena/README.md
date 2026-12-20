@@ -1,5 +1,11 @@
 # Arena export
 
+**Included in this repo:** `answers.json` (and the same records in `internal_export.json`), generated with
+`python export_arena.py --input ../arena/sample_inputs.json --force-answers` from the 12 fictional sample
+emails in `sample_inputs.json`. They are in DealPilot's **internal** format (one record per email: triage,
+classification, confidence, deal details, opportunity score, risk score and flags, reply draft, review status),
+because the official Arena schema was not available during the build.
+
 **Official format: BLOCKED.** The OVO starter kit (README, input/output schema, example answers,
 evaluation instructions) was not available during the build, so the official field mapping has
 not been written. DealPilot does not guess it, and claims no Arena accuracy.

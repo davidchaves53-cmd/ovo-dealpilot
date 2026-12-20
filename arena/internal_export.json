@@ -1,0 +1,484 @@
+[
+  {
+    "email_id": "syn_001",
+    "triage": "legitimate_opportunity",
+    "classification": "high_value_opportunity",
+    "confidence": 0.9,
+    "deal_details": {
+      "brand_name": "Lumen Skincare",
+      "brand_source": "email_text",
+      "campaign_type": "product launch",
+      "campaign_description": "We're planning a product launch campaign for our new SPF serum.",
+      "platforms": [
+        "Instagram"
+      ],
+      "deadlines": [
+        "Draft due March 8.",
+        "Go-live date: March 15"
+      ],
+      "creator_requirements": [],
+      "budget_text": "$4,500",
+      "budget_amount": 4500.0,
+      "currency": "USD",
+      "budget_candidates": [],
+      "deliverables": [
+        "2 Instagram Reels",
+        "3 Instagram Stories"
+      ],
+      "timeline": "March 8",
+      "usage_rights": "Usage rights: 30 days of paid usage on our brand channels",
+      "contact_name": "Priya Shah",
+      "contact_email": "priya@lumenskincare.example.com"
+    },
+    "opportunity_score": 93,
+    "risk_score": 0,
+    "risk_flags": [],
+    "reply": {
+      "subject": "Re: Paid partnership: Lumen SPF serum launch",
+      "body": "Hi Priya,\n\nThanks for the details on the Lumen Skincare campaign. The scope (2 Instagram Reels, 3 Instagram Stories) sounds interesting, and I'd like to review the full brief and contract before confirming.\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_002",
+    "triage": "legitimate_opportunity",
+    "classification": "high_value_opportunity",
+    "confidence": 0.9,
+    "deal_details": {
+      "brand_name": "Kiln Studio",
+      "brand_source": "email_text",
+      "campaign_type": null,
+      "campaign_description": "We want to feature our ceramic mugs in a spring campaign.",
+      "platforms": [
+        "YouTube"
+      ],
+      "deadlines": [
+        "Draft due April 20.",
+        "Go-live date: May 1."
+      ],
+      "creator_requirements": [
+        "Creators must have at least 50k followers."
+      ],
+      "budget_text": "$3,000",
+      "budget_amount": 3000.0,
+      "currency": "USD",
+      "budget_candidates": [],
+      "deliverables": [
+        "1 YouTube integration"
+      ],
+      "timeline": "April 20",
+      "usage_rights": "Usage rights: 60 days organic only",
+      "contact_name": "Dana Lee",
+      "contact_email": "dana@kilnstudio.example.com"
+    },
+    "opportunity_score": 93,
+    "risk_score": 0,
+    "risk_flags": [],
+    "reply": {
+      "subject": "Re: Holiday mug campaign",
+      "body": "Hi Dana,\n\nThanks for the details on the Kiln Studio campaign. The scope (1 YouTube integration) sounds interesting, and I'd like to review the full brief and contract before confirming.\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_003",
+    "triage": "legitimate_opportunity",
+    "classification": "high_value_opportunity",
+    "confidence": 0.9,
+    "deal_details": {
+      "brand_name": "TrailForge",
+      "brand_source": "email_text",
+      "campaign_type": "brand ambassador",
+      "campaign_description": null,
+      "platforms": [
+        "TikTok",
+        "Instagram"
+      ],
+      "deadlines": [
+        "Go-live date: April 10."
+      ],
+      "creator_requirements": [
+        "Usage rights: 90 days paid usage, no exclusivity."
+      ],
+      "budget_text": "$7,500",
+      "budget_amount": 7500.0,
+      "currency": "USD",
+      "budget_candidates": [],
+      "deliverables": [
+        "3 TikTok videos",
+        "2 Instagram Reels"
+      ],
+      "timeline": "April 10",
+      "usage_rights": "Usage rights: 90 days paid usage, no exclusivity",
+      "contact_name": "Marco Diaz",
+      "contact_email": "marco@trailforge.example.com"
+    },
+    "opportunity_score": 100,
+    "risk_score": 0,
+    "risk_flags": [],
+    "reply": {
+      "subject": "Re: Ambassador program: TrailForge boots",
+      "body": "Hi Marco,\n\nThanks for the details on the TrailForge campaign. The scope (3 TikTok videos, 2 Instagram Reels) sounds interesting, and I'd like to review the full brief and contract before confirming.\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_004",
+    "triage": "uncertain_needs_review",
+    "classification": "potential_deal",
+    "confidence": 0.8,
+    "deal_details": {
+      "brand_name": "Peakline Outdoor",
+      "brand_source": "email_text",
+      "campaign_type": null,
+      "campaign_description": "We'd love to collaborate on a campaign featuring 1 YouTube integration about our new trail pack.",
+      "platforms": [
+        "YouTube"
+      ],
+      "deadlines": [],
+      "creator_requirements": [],
+      "budget_text": null,
+      "budget_amount": null,
+      "currency": null,
+      "budget_candidates": [],
+      "deliverables": [
+        "1 YouTube integration"
+      ],
+      "timeline": null,
+      "usage_rights": null,
+      "contact_name": "Jordan",
+      "contact_email": "jordan@peakline.example.com"
+    },
+    "opportunity_score": 55,
+    "risk_score": 0,
+    "risk_flags": [],
+    "reply": {
+      "subject": "Re: Collab idea",
+      "body": "Hi Jordan,\n\nThanks for reaching out about Peakline Outdoor. This could be a good fit. Before I can review it properly, could you share:\n- the budget or rate for this campaign\n- the timeline and posting dates\n- usage rights and any exclusivity terms\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_005",
+    "triage": "uncertain_needs_review",
+    "classification": "potential_deal",
+    "confidence": 0.8,
+    "deal_details": {
+      "brand_name": "Orbit Audio",
+      "brand_source": "email_text",
+      "campaign_type": null,
+      "campaign_description": null,
+      "platforms": [
+        "TikTok"
+      ],
+      "deadlines": [
+        "Draft due March 20.",
+        "Go-live date: March 10."
+      ],
+      "creator_requirements": [],
+      "budget_text": "Conflicting amounts: $2,000; $5,000",
+      "budget_amount": null,
+      "currency": "USD",
+      "budget_candidates": [
+        "$2,000",
+        "$5,000"
+      ],
+      "deliverables": [
+        "1 TikTok video"
+      ],
+      "timeline": "March 20",
+      "usage_rights": "Actually we can offer $5,000 total if you add usage rights",
+      "contact_name": "Alex",
+      "contact_email": "alex@orbitaudio.example.com"
+    },
+    "opportunity_score": 55,
+    "risk_score": 0,
+    "risk_flags": [],
+    "reply": {
+      "subject": "Re: TikTok campaign",
+      "body": "Hi Alex,\n\nThanks for reaching out about Orbit Audio. This could be a good fit. Before I can review it properly, could you share:\n- confirmation of the timeline (the dates in your email don't line up: draft deadline falls after the go-live date)\n- the confirmed budget (the email mentions $2,000 and $5,000)\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_006",
+    "triage": "legitimate_opportunity",
+    "classification": "low_value",
+    "confidence": 0.95,
+    "deal_details": {
+      "brand_name": "Fernway Tea",
+      "brand_source": "email_text",
+      "campaign_type": "gifted",
+      "campaign_description": null,
+      "platforms": [
+        "Instagram"
+      ],
+      "deadlines": [],
+      "creator_requirements": [],
+      "budget_text": null,
+      "budget_amount": null,
+      "currency": null,
+      "budget_candidates": [],
+      "deliverables": [
+        "Instagram Story"
+      ],
+      "timeline": null,
+      "usage_rights": null,
+      "contact_name": "Mira",
+      "contact_email": "hello@fernwaytea.example.com"
+    },
+    "opportunity_score": 55,
+    "risk_score": 0,
+    "risk_flags": [],
+    "reply": {
+      "subject": "Re: Gifted tea box",
+      "body": "Hi Mira,\n\nThank you for thinking of me for Fernway Tea. I'm focusing on paid partnerships that fit my current schedule, so I'll pass on this one. If a paid campaign comes up in future, I'd be glad to hear about it.\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_007",
+    "triage": "legitimate_opportunity",
+    "classification": "potential_deal",
+    "confidence": 0.95,
+    "deal_details": {
+      "brand_name": "Novabrew Coffee",
+      "brand_source": "email_text",
+      "campaign_type": null,
+      "campaign_description": "partnership opportunity from Novabrew Coffee.",
+      "platforms": [
+        "Instagram"
+      ],
+      "deadlines": [
+        "Posting date: Feb 14."
+      ],
+      "creator_requirements": [],
+      "budget_text": "$900",
+      "budget_amount": 900.0,
+      "currency": "USD",
+      "budget_candidates": [],
+      "deliverables": [
+        "1 Instagram Reel"
+      ],
+      "timeline": null,
+      "usage_rights": null,
+      "contact_name": "Leo",
+      "contact_email": "ops@novabrew.example.com"
+    },
+    "opportunity_score": 69,
+    "risk_score": 0,
+    "risk_flags": [],
+    "reply": {
+      "subject": "Re: Coffee partnership",
+      "body": "Hi Leo,\n\nThanks for reaching out about Novabrew Coffee. This could be a good fit. Before I can review it properly, could you share:\n- the timeline and posting dates\n- usage rights and any exclusivity terms\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_008",
+    "triage": "suspicious_possible_scam",
+    "classification": "potential_deal",
+    "confidence": 0.95,
+    "deal_details": {
+      "brand_name": "Glowup Labs",
+      "brand_source": "email_text",
+      "campaign_type": null,
+      "campaign_description": "Partnership with Glowup Labs.",
+      "platforms": [
+        "Instagram"
+      ],
+      "deadlines": [],
+      "creator_requirements": [],
+      "budget_text": "$800",
+      "budget_amount": 800.0,
+      "currency": "USD",
+      "budget_candidates": [],
+      "deliverables": [
+        "1 Instagram post"
+      ],
+      "timeline": null,
+      "usage_rights": null,
+      "contact_name": null,
+      "contact_email": "deals@glowuplabs.example.com"
+    },
+    "opportunity_score": 34,
+    "risk_score": 45,
+    "risk_flags": [
+      "urgency_pressure",
+      "off_platform_contact",
+      "suspicious_link",
+      "no_named_contact"
+    ],
+    "reply": {
+      "subject": "Re: Quick collab?",
+      "body": "Hello,\n\nThanks for reaching out about Glowup Labs. This could be a good fit. Before I can review it properly, could you share:\n- the timeline and posting dates\n- usage rights and any exclusivity terms\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_009",
+    "triage": "suspicious_possible_scam",
+    "classification": "scam",
+    "confidence": 0.9,
+    "deal_details": {
+      "brand_name": "Lumen Skincare",
+      "brand_source": "email_text",
+      "campaign_type": "ambassador",
+      "campaign_description": null,
+      "platforms": [
+        "Instagram"
+      ],
+      "deadlines": [],
+      "creator_requirements": [],
+      "budget_text": "$3,000",
+      "budget_amount": 3000.0,
+      "currency": "USD",
+      "budget_candidates": [],
+      "deliverables": [
+        "3 Instagram Reels"
+      ],
+      "timeline": null,
+      "usage_rights": null,
+      "contact_name": "Priya",
+      "contact_email": "priya@lumensk1ncare.example.com"
+    },
+    "opportunity_score": 22,
+    "risk_score": 75,
+    "risk_flags": [
+      "official_claim",
+      "link_text_mismatch",
+      "uncommon_link_domain",
+      "lookalike_domain",
+      "reply_to_other_address"
+    ],
+    "reply": {
+      "subject": "Re: Lumen Skincare ambassador program",
+      "body": "Hi Priya,\n\nThanks for reaching out. Before going further, could you share an official company website, a work email on the company's domain, and a written agreement? We don't pay any fees, share login or bank details, or accept payment outside a signed contract.\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_010",
+    "triage": "suspicious_possible_scam",
+    "classification": "scam",
+    "confidence": 0.95,
+    "deal_details": {
+      "brand_name": "Quickfame",
+      "brand_source": "sender_domain",
+      "campaign_type": "brand ambassador",
+      "campaign_description": null,
+      "platforms": [],
+      "deadlines": [
+        "To activate your account, pay the $150 onboarding fee in Bitcoin within 24 hours."
+      ],
+      "creator_requirements": [],
+      "budget_text": "$12,000",
+      "budget_amount": 12000.0,
+      "currency": "USD",
+      "budget_candidates": [],
+      "deliverables": [],
+      "timeline": "24 hours",
+      "usage_rights": null,
+      "contact_name": null,
+      "contact_email": "vip.deals@quickfame.example.com"
+    },
+    "opportunity_score": 4,
+    "risk_score": 95,
+    "risk_flags": [
+      "upfront_fee",
+      "crypto_payment",
+      "urgency_pressure",
+      "off_platform_contact",
+      "generic_greeting",
+      "no_named_contact"
+    ],
+    "reply": {
+      "subject": "Re: URGENT: You've been selected!",
+      "body": "Hello,\n\nThanks for reaching out. Before going further, could you share an official company website, a work email on the company's domain, and a written agreement? We don't pay any fees, share login or bank details, or accept payment outside a signed contract.\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_011",
+    "triage": "spam",
+    "classification": "spam",
+    "confidence": 0.95,
+    "deal_details": {
+      "brand_name": "Click",
+      "brand_source": "email_text",
+      "campaign_type": null,
+      "campaign_description": null,
+      "platforms": [],
+      "deadlines": [
+        "Click here to get started today."
+      ],
+      "creator_requirements": [],
+      "budget_text": null,
+      "budget_amount": null,
+      "currency": null,
+      "budget_candidates": [],
+      "deliverables": [],
+      "timeline": null,
+      "usage_rights": null,
+      "contact_name": null,
+      "contact_email": "growth@reachboost.example.com"
+    },
+    "opportunity_score": 0,
+    "risk_score": 20,
+    "risk_flags": [
+      "brand_domain_mismatch",
+      "no_named_contact"
+    ],
+    "reply": {
+      "subject": "Re: Grow your channel fast",
+      "body": "No reply recommended. This looks like marketing or spam.",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  },
+  {
+    "email_id": "syn_012",
+    "triage": "uncertain_needs_review",
+    "classification": "potential_deal",
+    "confidence": 0.5,
+    "deal_details": {
+      "brand_name": "Sunpeakfitness",
+      "brand_source": "sender_domain",
+      "campaign_type": null,
+      "campaign_description": null,
+      "platforms": [],
+      "deadlines": [],
+      "creator_requirements": [],
+      "budget_text": null,
+      "budget_amount": null,
+      "currency": null,
+      "budget_candidates": [],
+      "deliverables": [],
+      "timeline": null,
+      "usage_rights": null,
+      "contact_name": null,
+      "contact_email": "kai@sunpeakfitness.example.com"
+    },
+    "opportunity_score": 27,
+    "risk_score": 5,
+    "risk_flags": [
+      "no_named_contact"
+    ],
+    "reply": {
+      "subject": "Re: Hey!",
+      "body": "Hello,\n\nThanks for reaching out about Sunpeakfitness. This could be a good fit. Before I can review it properly, could you share:\n- the budget or rate for this campaign\n- the exact deliverables (platforms, number of posts)\n- the timeline and posting dates\n- usage rights and any exclusivity terms\n\nBest regards,\n[Your name]",
+      "source": "suggested_draft"
+    },
+    "review_status": "not_reviewed"
+  }
+]
